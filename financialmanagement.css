@@ -1,0 +1,195 @@
+﻿.financial-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 24px;
+  background: #f5f8f5;
+  color: #263b32;
+  box-sizing: border-box;
+}
+
+.financial-header {
+  margin-bottom: 22px;
+}
+
+.financial-header h1 {
+  margin: 0 0 6px;
+  color: #087d62;
+}
+
+.financial-header p {
+  margin: 0;
+  color: #718078;
+}
+
+.financial-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.financial-tabs button {
+  padding: 10px 20px;
+  border: 1px solid #d6e3da;
+  border-radius: 8px;
+  background: white;
+  color: #385448;
+  cursor: pointer;
+}
+
+.financial-tabs button.active {
+  background: #087d62;
+  color: white;
+  border-color: #087d62;
+}
+
+.financial-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  padding: 18px;
+  background: white;
+  border: 1px solid #e3ece5;
+  border-radius: 12px;
+}
+
+.summary-card p {
+  margin: 0 0 10px;
+  color: #718078;
+}
+
+.summary-card h2 {
+  margin: 0;
+  color: #087d62;
+}
+
+.financial-form,
+.financial-table-container {
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+  border: 1px solid #e3ece5;
+  border-radius: 12px;
+}
+
+.financial-form h3,
+.financial-table-container h3 {
+  margin: 0 0 16px;
+  color: #087d62;
+}
+
+.financial-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.financial-form input,
+.financial-form select {
+  width: 100%;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #d6e3da;
+  border-radius: 7px;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.description-input {
+  grid-column: 1 / -1;
+}
+
+.financial-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.save-button,
+.cancel-button,
+.edit-button,
+.delete-button {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.save-button {
+  background: #087d62;
+  color: white;
+}
+
+.cancel-button {
+  background: #e9efeb;
+  color: #385448;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.financial-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.financial-table th,
+.financial-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #e8eee9;
+  white-space: nowrap;
+}
+
+.financial-table th {
+  background: #f2f7f3;
+  color: #385448;
+}
+
+.empty-records {
+  padding: 25px !important;
+  text-align: center;
+  color: #87948c;
+}
+
+.table-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.edit-button {
+  background: #fff1c9;
+  color: #805b00;
+}
+
+.delete-button {
+  background: #fde8e6;
+  color: #b33a32;
+}
+
+@media (max-width: 600px) {
+  .financial-page {
+    padding: 15px;
+  }
+
+  .financial-summary,
+  .financial-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .description-input {
+    grid-column: auto;
+  }
+
+  .financial-tabs button {
+    flex: 1;
+    padding: 10px;
+  }
+}
+
